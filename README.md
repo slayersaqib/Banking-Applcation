@@ -204,23 +204,7 @@ Math | 76.00% | C
 Physics | 72.50% | C
 
 Cumulative GPA: 2.00
----------------------------
-Transcript for Sumit (S2)
 
-Chemistry | 0.00% | F
-Biology | 65.00% | D
-
-Cumulative GPA: 0.80
----------------------------
-Transcript for Puneeth (S3)
-
-History | 0.00% | F
-
-Geography | 0.00% | F
-
-Economics | 0.00% | F
-
-Cumulative GPA: 0.00
 
 
 
